@@ -3,22 +3,26 @@
 //  TripHub
 //
 //  Created by Andito Rizkyka Rianto on 10/04/26.
-//
+
 
 import SwiftUI
 
 struct ContentView: View {
+    @AppStorage("hasCompletedOnboarding") private var hasCompletedOnboarding: Bool = false
+    @Binding var selectedTab: Int
+    @Binding var deepLinkCategory: DocumentCategory?
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        if hasCompletedOnboarding {
+            MainTabView(selectedTab: $selectedTab, deepLinkCategory: $deepLinkCategory)
+        } else {
+            NavigationStack {
+                OnboardingFirst()
+            }
         }
-        .padding()
     }
 }
 
 #Preview {
-    ContentView()
+    ContentView(selectedTab: .constant(0), deepLinkCategory: .constant(nil))
 }

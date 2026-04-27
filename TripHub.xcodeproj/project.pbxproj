@@ -6,19 +6,106 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		07494C2D2F94DB8D0061A7C6 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 07494BD62F94D70A0061A7C6 /* WidgetKit.framework */; };
+		07494C2E2F94DB8D0061A7C6 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 07494BD82F94D70A0061A7C6 /* SwiftUI.framework */; };
+		07494C3D2F94DB8D0061A7C6 /* TripHubWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 07494C2C2F94DB8D0061A7C6 /* TripHubWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		07494C3B2F94DB8D0061A7C6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 07A034FB2F88AB65003561A7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 07494C2B2F94DB8D0061A7C6;
+			remoteInfo = TripHubWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		07494BEF2F94D70C0061A7C6 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				07494C3D2F94DB8D0061A7C6 /* TripHubWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		07494BD62F94D70A0061A7C6 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		07494BD82F94D70A0061A7C6 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		07494C2C2F94DB8D0061A7C6 /* TripHubWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TripHubWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		07A035032F88AB65003561A7 /* TripHub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TripHub.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		07494C272F94D8760061A7C6 /* Exceptions for "TripHub" folder in "TripHub" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 07A035022F88AB65003561A7 /* TripHub */;
+		};
+		0781D03D2F951FB600BD2BB9 /* Exceptions for "TripHubWidget" folder in "TripHub" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				Info.plist,
+				TripHubWidget.swift,
+				TripHubWidgetBundle.swift,
+				TripHubWidgetControl.swift,
+				TripHubWidgetLiveActivity.swift,
+			);
+			target = 07A035022F88AB65003561A7 /* TripHub */;
+		};
+		0781D03E2F951FB600BD2BB9 /* Exceptions for "TripHubWidget" folder in "TripHubWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				TripHubWidget.swift,
+				TripHubWidgetBundle.swift,
+				TripHubWidgetControl.swift,
+				TripHubWidgetLiveActivity.swift,
+			);
+			target = 07494C2B2F94DB8D0061A7C6 /* TripHubWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		0781D0372F951FB500BD2BB9 /* TripHubWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				0781D03D2F951FB600BD2BB9 /* Exceptions for "TripHubWidget" folder in "TripHub" target */,
+				0781D03E2F951FB600BD2BB9 /* Exceptions for "TripHubWidget" folder in "TripHubWidgetExtension" target */,
+			);
+			path = TripHubWidget;
+			sourceTree = "<group>";
+		};
 		07A035052F88AB65003561A7 /* TripHub */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				07494C272F94D8760061A7C6 /* Exceptions for "TripHub" folder in "TripHub" target */,
+			);
 			path = TripHub;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		07494C292F94DB8D0061A7C6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07494C2E2F94DB8D0061A7C6 /* SwiftUI.framework in Frameworks */,
+				07494C2D2F94DB8D0061A7C6 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		07A035002F88AB65003561A7 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -29,10 +116,21 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		07494BD52F94D70A0061A7C6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				07494BD62F94D70A0061A7C6 /* WidgetKit.framework */,
+				07494BD82F94D70A0061A7C6 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		07A034FA2F88AB65003561A7 = {
 			isa = PBXGroup;
 			children = (
+				0781D0372F951FB500BD2BB9 /* TripHubWidget */,
 				07A035052F88AB65003561A7 /* TripHub */,
+				07494BD52F94D70A0061A7C6 /* Frameworks */,
 				07A035042F88AB65003561A7 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +139,7 @@
 			isa = PBXGroup;
 			children = (
 				07A035032F88AB65003561A7 /* TripHub.app */,
+				07494C2C2F94DB8D0061A7C6 /* TripHubWidgetExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,6 +147,25 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		07494C2B2F94DB8D0061A7C6 /* TripHubWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 07494C3E2F94DB8D0061A7C6 /* Build configuration list for PBXNativeTarget "TripHubWidgetExtension" */;
+			buildPhases = (
+				07494C282F94DB8D0061A7C6 /* Sources */,
+				07494C292F94DB8D0061A7C6 /* Frameworks */,
+				07494C2A2F94DB8D0061A7C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TripHubWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = TripHubWidgetExtension;
+			productReference = 07494C2C2F94DB8D0061A7C6 /* TripHubWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		07A035022F88AB65003561A7 /* TripHub */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 07A0350E2F88AB66003561A7 /* Build configuration list for PBXNativeTarget "TripHub" */;
@@ -55,12 +173,15 @@
 				07A034FF2F88AB65003561A7 /* Sources */,
 				07A035002F88AB65003561A7 /* Frameworks */,
 				07A035012F88AB65003561A7 /* Resources */,
+				07494BEF2F94D70C0061A7C6 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				07494C3C2F94DB8D0061A7C6 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
+				0781D0372F951FB500BD2BB9 /* TripHubWidget */,
 				07A035052F88AB65003561A7 /* TripHub */,
 			);
 			name = TripHub;
@@ -80,6 +201,9 @@
 				LastSwiftUpdateCheck = 2640;
 				LastUpgradeCheck = 2640;
 				TargetAttributes = {
+					07494C2B2F94DB8D0061A7C6 = {
+						CreatedOnToolsVersion = 26.4;
+					};
 					07A035022F88AB65003561A7 = {
 						CreatedOnToolsVersion = 26.4;
 					};
@@ -100,11 +224,19 @@
 			projectRoot = "";
 			targets = (
 				07A035022F88AB65003561A7 /* TripHub */,
+				07494C2B2F94DB8D0061A7C6 /* TripHubWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		07494C2A2F94DB8D0061A7C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		07A035012F88AB65003561A7 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -115,6 +247,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		07494C282F94DB8D0061A7C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		07A034FF2F88AB65003561A7 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -124,7 +263,77 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		07494C3C2F94DB8D0061A7C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 07494C2B2F94DB8D0061A7C6 /* TripHubWidgetExtension */;
+			targetProxy = 07494C3B2F94DB8D0061A7C6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		07494C3F2F94DB8D0061A7C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = TripHubWidget/TripHubWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SJ25JWH9X6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TripHubWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TripHubWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ditorizkyka.TripHub.TripHubWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		07494C402F94DB8D0061A7C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = TripHubWidget/TripHubWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SJ25JWH9X6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TripHubWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TripHubWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ditorizkyka.TripHub.TripHubWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		07A0350C2F88AB66003561A7 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -178,7 +387,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -236,7 +445,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -251,11 +460,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TripHub/TripHub.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = SJ25JWH9X6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TripHub/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -283,11 +494,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TripHub/TripHub.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = SJ25JWH9X6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TripHub/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -313,6 +526,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		07494C3E2F94DB8D0061A7C6 /* Build configuration list for PBXNativeTarget "TripHubWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				07494C3F2F94DB8D0061A7C6 /* Debug */,
+				07494C402F94DB8D0061A7C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		07A034FE2F88AB65003561A7 /* Build configuration list for PBXProject "TripHub" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
